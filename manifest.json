@@ -1,0 +1,12 @@
+{
+	"name": "user defined css",
+	"version": "1.0",
+	"description": "user defined css",
+	"content_scripts": [
+		{
+			"matches": ["http://www.jgrants-portal.go.jp/*"],
+			"css": ["jgrants-portal.go.jp.css"]
+		}
+	],
+	"manifest_version": 2
+}

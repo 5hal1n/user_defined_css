@@ -1,0 +1,415 @@
+/* J-Grants Portal Dark Mode CSS */
+
+/* ===== CSS Variables ===== */
+:root {
+    --dark-bg-primary: #1a1a1a;
+    --dark-bg-secondary: #2d2d2d;
+    --dark-bg-tertiary: #3a3a3a;
+    --dark-text-primary: #e0e0e0;
+    --dark-text-secondary: #b0b0b0;
+    --dark-accent: #4db8d6;
+    --dark-accent-hover: #6ecff7;
+    --dark-border: #404040;
+    --dark-success: #4caf50;
+    --dark-warning: #ff9800;
+    --dark-error: #f44336;
+}
+
+/* ===== Base Elements ===== */
+html,
+body {
+    background-color: var(--dark-bg-primary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+/* ===== Main Content Areas ===== */
+.main-content,
+.content,
+.container,
+.wrapper,
+main,
+article,
+section {
+    background-color: var(--dark-bg-primary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+/* ===== Header & Navigation ===== */
+header,
+.header,
+nav,
+.navbar,
+.nav-bar,
+.navigation {
+    background-color: var(--dark-bg-secondary) !important;
+    color: var(--dark-text-primary) !important;
+    border-color: var(--dark-border) !important;
+}
+
+/* ===== Footer ===== */
+footer,
+.footer {
+    background-color: var(--dark-bg-secondary) !important;
+    color: var(--dark-text-secondary) !important;
+    border-color: var(--dark-border) !important;
+}
+
+/* ===== Cards & Panels ===== */
+.mat-card,
+.mat-mdc-card,
+.card,
+.panel,
+.box,
+[class*="card"],
+[class*="panel"] {
+    background-color: var(--dark-bg-secondary) !important;
+    color: var(--dark-text-primary) !important;
+    border-color: var(--dark-border) !important;
+}
+
+.mat-card-title,
+.mat-mdc-card-title,
+.card-title {
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-card-subtitle,
+.mat-mdc-card-subtitle,
+.card-subtitle {
+    color: var(--dark-text-secondary) !important;
+}
+
+/* ===== Form Elements ===== */
+.mat-form-field,
+.mat-mdc-form-field {
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-form-field-label,
+.mat-mdc-floating-label,
+.mdc-floating-label,
+label {
+    color: var(--dark-text-secondary) !important;
+}
+
+input,
+textarea,
+select,
+.mat-input-element,
+.mat-mdc-input-element,
+.mdc-text-field__input {
+    background-color: var(--dark-bg-tertiary) !important;
+    color: var(--dark-text-primary) !important;
+    border-color: var(--dark-border) !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: var(--dark-text-secondary) !important;
+}
+
+.mat-form-field-outline,
+.mdc-notched-outline__leading,
+.mdc-notched-outline__notch,
+.mdc-notched-outline__trailing {
+    border-color: var(--dark-border) !important;
+}
+
+.mat-form-field-underline {
+    background-color: var(--dark-border) !important;
+}
+
+/* ===== Buttons ===== */
+.mat-button,
+.mat-mdc-button,
+.mat-raised-button,
+.mat-mdc-raised-button,
+.mat-flat-button,
+.mat-mdc-flat-button,
+button:not(.mat-primary):not(.mat-accent):not(.mat-warn) {
+    background-color: var(--dark-bg-tertiary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-primary,
+.mat-mdc-button.mat-primary,
+.mat-mdc-raised-button.mat-primary,
+.mat-mdc-flat-button.mat-primary {
+    background-color: var(--dark-accent) !important;
+    color: #ffffff !important;
+}
+
+.mat-stroked-button,
+.mat-mdc-outlined-button {
+    border-color: var(--dark-border) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+/* ===== Links ===== */
+a,
+.mat-mdc-button-base,
+a:visited {
+    color: var(--dark-accent-hover) !important;
+}
+
+a:hover {
+    color: var(--dark-accent) !important;
+}
+
+/* ===== Tables ===== */
+table,
+.mat-table,
+.mat-mdc-table {
+    background-color: var(--dark-bg-secondary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+th,
+.mat-header-cell,
+.mat-mdc-header-cell {
+    background-color: var(--dark-bg-tertiary) !important;
+    color: var(--dark-text-primary) !important;
+    border-color: var(--dark-border) !important;
+}
+
+td,
+.mat-cell,
+.mat-mdc-cell {
+    color: var(--dark-text-primary) !important;
+    border-color: var(--dark-border) !important;
+}
+
+tr:hover,
+.mat-row:hover,
+.mat-mdc-row:hover {
+    background-color: var(--dark-bg-tertiary) !important;
+}
+
+/* ===== Lists ===== */
+.mat-list,
+.mat-mdc-list,
+.mat-nav-list,
+.mat-mdc-nav-list,
+ul,
+ol {
+    background-color: transparent !important;
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-list-item,
+.mat-mdc-list-item,
+li {
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-list-item:hover,
+.mat-mdc-list-item:hover {
+    background-color: var(--dark-bg-tertiary) !important;
+}
+
+/* ===== Dialogs & Modals ===== */
+.mat-dialog-container,
+.mat-mdc-dialog-container,
+.mdc-dialog__surface,
+.modal,
+.dialog {
+    background-color: var(--dark-bg-secondary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-dialog-title,
+.mat-mdc-dialog-title {
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-dialog-content,
+.mat-mdc-dialog-content {
+    color: var(--dark-text-primary) !important;
+}
+
+/* ===== Select & Dropdown ===== */
+.mat-select,
+.mat-mdc-select {
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-select-panel,
+.mat-mdc-select-panel,
+.mat-option,
+.mat-mdc-option,
+.cdk-overlay-pane {
+    background-color: var(--dark-bg-secondary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-option:hover,
+.mat-mdc-option:hover {
+    background-color: var(--dark-bg-tertiary) !important;
+}
+
+/* ===== Menu ===== */
+.mat-menu-panel,
+.mat-mdc-menu-panel {
+    background-color: var(--dark-bg-secondary) !important;
+}
+
+.mat-menu-item,
+.mat-mdc-menu-item {
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-menu-item:hover,
+.mat-mdc-menu-item:hover {
+    background-color: var(--dark-bg-tertiary) !important;
+}
+
+/* ===== Tabs ===== */
+.mat-tab-group,
+.mat-mdc-tab-group {
+    background-color: var(--dark-bg-primary) !important;
+}
+
+.mat-tab-label,
+.mat-mdc-tab {
+    color: var(--dark-text-secondary) !important;
+}
+
+.mat-tab-label-active,
+.mat-mdc-tab.mdc-tab--active {
+    color: var(--dark-accent) !important;
+}
+
+.mat-ink-bar,
+.mdc-tab-indicator__content--underline {
+    background-color: var(--dark-accent) !important;
+}
+
+/* ===== Expansion Panel / Accordion ===== */
+.mat-expansion-panel,
+.mat-mdc-expansion-panel {
+    background-color: var(--dark-bg-secondary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-expansion-panel-header,
+.mat-mdc-expansion-panel-header {
+    background-color: var(--dark-bg-secondary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-expansion-panel-header:hover {
+    background-color: var(--dark-bg-tertiary) !important;
+}
+
+/* ===== Checkbox & Radio ===== */
+.mat-checkbox,
+.mat-mdc-checkbox,
+.mat-radio-button,
+.mat-mdc-radio-button {
+    color: var(--dark-text-primary) !important;
+}
+
+.mat-checkbox-frame,
+.mdc-checkbox__background {
+    border-color: var(--dark-border) !important;
+}
+
+/* ===== Slider ===== */
+.mat-slider,
+.mat-mdc-slider {
+    color: var(--dark-accent) !important;
+}
+
+/* ===== Progress ===== */
+.mat-progress-bar,
+.mat-mdc-progress-bar {
+    background-color: var(--dark-bg-tertiary) !important;
+}
+
+/* ===== Tooltip ===== */
+.mat-tooltip,
+.mat-mdc-tooltip {
+    background-color: var(--dark-bg-tertiary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+/* ===== Snackbar ===== */
+.mat-snack-bar-container,
+.mat-mdc-snack-bar-container {
+    background-color: var(--dark-bg-tertiary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+/* ===== Dividers ===== */
+hr,
+.mat-divider,
+.mat-mdc-divider {
+    border-color: var(--dark-border) !important;
+}
+
+/* ===== Icons ===== */
+.mat-icon,
+.material-icons {
+    color: var(--dark-text-primary) !important;
+}
+
+/* ===== Chip ===== */
+.mat-chip,
+.mat-mdc-chip {
+    background-color: var(--dark-bg-tertiary) !important;
+    color: var(--dark-text-primary) !important;
+}
+
+/* ===== Badge ===== */
+.mat-badge-content,
+.mat-mdc-badge-content {
+    background-color: var(--dark-accent) !important;
+    color: #ffffff !important;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--dark-bg-tertiary);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555555;
+}
+
+/* ===== Status Colors ===== */
+.success,
+.mat-success {
+    color: var(--dark-success) !important;
+}
+
+.warning,
+.mat-warning {
+    color: var(--dark-warning) !important;
+}
+
+.error,
+.mat-error,
+.mat-mdc-form-field-error {
+    color: var(--dark-error) !important;
+}
+
+/* ===== Image Brightness Adjustment ===== */
+img {
+    opacity: 0.9;
+}
+
+/* ===== Selection ===== */
+::selection {
+    background-color: var(--dark-accent);
+    color: #ffffff;
+}
