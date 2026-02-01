@@ -5,8 +5,8 @@
 	"content_scripts": [
 		{
 			"matches": ["http://www.jgrants-portal.go.jp/*"],
-			"css": ["jgrants-portal.go.jp.css"]
+			"css": ["style/jgrants-portal.go.jp.css"]
 		}
 	],
-	"manifest_version": 2
+	"manifest_version": 3
 }
